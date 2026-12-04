@@ -1,8 +1,8 @@
 # Hi, I'm Rayen 👋
 
-🎓 Networks & Telecommunications engineering student at **INSAT** (Tunis)
-⚙️ I build things around **optimization**, **IoT** and **cloud networking**
-📍 Tunis, Tunisia
+- 🎓 Networks & Telecommunications engineering student at **INSAT** (Tunis)
+- ⚙️ I build things around **optimization**, **IoT** and **cloud networking**
+- 📍 Tunis, Tunisia
 
 ## 🚀 Featured projects
 
