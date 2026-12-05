@@ -12,6 +12,10 @@
 | [**smart-agri-sensor**](https://github.com/RayenGuedrii/smart-agri-sensor) | Low-power ESP32 soil and weather sensor with on-device irrigation logic, MQTT telemetry, a Node-RED dashboard and a Python simulator | C++ · ESP32 · MQTT · Node-RED |
 | [**blending-optimizer**](https://github.com/RayenGuedrii/blending-optimizer) | Cocktail blending problem solved with linear programming, with a desktop GUI | Python · PuLP / Gurobi · PyQt5 |
 | [**delivery-robot-simulator**](https://github.com/RayenGuedrii/delivery-robot-simulator) | Object-oriented simulator of a connected delivery robot on an interactive map | Java · Swing · OOP |
+| [**TalentFlow-AI**](https://github.com/RayenGuedrii/TalentFlow-AI) | HR platform that reads employee and candidate documents (CVs, payslips, contracts, IDs) with OCR and GPT, builds talent profiles, and offers semantic search and job ↔ profile matching | Node.js · Express · SQL Server · OpenAI · Tesseract |
+| [**CryoFIV**](https://github.com/RayenGuedrii/CryoFIV) | Offline desktop app that manages sperm cryopreservation tanks for an IVF lab: straws, patients, 5-year alerts, movement history, Excel import/export | Electron · JavaScript · SheetJS · Tailwind |
+| [**Purchase-Bot**](https://github.com/RayenGuedrii/Purchase-Bot) | Bot that watches ticketing sites and adds the ticket to the cart as soon as it is back in stock (payment stays manual) | Python · Playwright |
+| [**Cimea-Auto**](https://github.com/RayenGuedrii/Cimea-Auto) | Automation that refreshes the CIMEA DiploMe portal and moves through the request wizard until the payment step opens | Python · Playwright |
 
 ## 🛠️ Tech stack
 
