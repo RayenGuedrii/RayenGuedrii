@@ -8,10 +8,10 @@
 
 | Project | What it is | Stack |
 |---|---|---|
-| [**operations-research-optimizer**](https://github.com/RayenGuedrii/operations-research-optimizer) | Five planning problems (crops, project scheduling with a Pareto front, staff, maintenance, logistics) modeled as LP / MILP, with a Streamlit dashboard | Python · PuLP · Streamlit · pytest |
-| [**smart-agri-sensor**](https://github.com/RayenGuedrii/smart-agri-sensor) | Low-power ESP32 soil and weather sensor with on-device irrigation logic, MQTT telemetry, a Node-RED dashboard and a Python simulator | C++ · ESP32 · MQTT · Node-RED |
-| [**blending-optimizer**](https://github.com/RayenGuedrii/blending-optimizer) | Cocktail blending problem solved with linear programming, with a desktop GUI | Python · PuLP / Gurobi · PyQt5 |
-| [**delivery-robot-simulator**](https://github.com/RayenGuedrii/delivery-robot-simulator) | Object-oriented simulator of a connected delivery robot on an interactive map | Java · Swing · OOP |
+| [**Operations-Research-Optimizer**](https://github.com/RayenGuedrii/operations-research-optimizer) | Five planning problems (crops, project scheduling with a Pareto front, staff, maintenance, logistics) modeled as LP / MILP, with a Streamlit dashboard | Python · PuLP · Streamlit · pytest |
+| [**Smart-Agri-Sensor**](https://github.com/RayenGuedrii/smart-agri-sensor) | Low-power ESP32 soil and weather sensor with on-device irrigation logic, MQTT telemetry, a Node-RED dashboard and a Python simulator | C++ · ESP32 · MQTT · Node-RED |
+| [**Blending-Optimizer**](https://github.com/RayenGuedrii/blending-optimizer) | Cocktail blending problem solved with linear programming, with a desktop GUI | Python · PuLP / Gurobi · PyQt5 |
+| [**Delivery-Robot-Simulator**](https://github.com/RayenGuedrii/delivery-robot-simulator) | Object-oriented simulator of a connected delivery robot on an interactive map | Java · Swing · OOP |
 | [**TalentFlow-AI**](https://github.com/RayenGuedrii/TalentFlow-AI) | HR platform that reads employee and candidate documents (CVs, payslips, contracts, IDs) with OCR and GPT, builds talent profiles, and offers semantic search and job ↔ profile matching | Node.js · Express · SQL Server · OpenAI · Tesseract |
 | [**CryoFIV**](https://github.com/RayenGuedrii/CryoFIV) | Offline desktop app that manages sperm cryopreservation tanks for an IVF lab: straws, patients, 5-year alerts, movement history, Excel import/export | Electron · JavaScript · SheetJS · Tailwind |
 | [**Purchase-Bot**](https://github.com/RayenGuedrii/Purchase-Bot) | Bot that watches ticketing sites and adds the ticket to the cart as soon as it is back in stock (payment stays manual) | Python · Playwright |
